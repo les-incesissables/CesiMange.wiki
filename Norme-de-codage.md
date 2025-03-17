@@ -29,6 +29,8 @@
 
 import React, { useState, useEffect } from 'react';
 
+//#region Methods
+
 // cm - 10/03/2025 - Hook personnalisé pour récupérer les données utilisateur
 function useUserData(pUserId) {
   const [lUserData, setUserData] = useState(null);
@@ -81,5 +83,7 @@ function UserProfile({ pUserId, pShowDetails }) {
     </div>
   );
 }
+
+//#endregion
 
 export default UserProfile;
