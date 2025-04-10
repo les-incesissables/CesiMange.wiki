@@ -1,4 +1,4 @@
-# 📝 Smart Commits Jira - Guide rapide
+# 📝 Smart Commit Jira - Guide rapide
 
 ## 🚀 Commandes de base
 
